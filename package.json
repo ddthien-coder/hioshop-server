@@ -31,7 +31,7 @@
     "think-model-mysql": "^1.0.0",
     "think-view": "^1.0.11",
     "think-view-nunjucks": "^1.0.7",
-    "thinkjs": "^3.0.0",
+    "thinkjs": "^4.0.0",
     "weixinpay": "^1.0.12",
     "xml2js": "^0.4.19"
   },
